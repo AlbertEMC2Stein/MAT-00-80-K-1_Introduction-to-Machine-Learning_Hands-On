@@ -20,6 +20,9 @@ seaborn>=0.13,<0.14
 # trees, ensembles, permutation importance, and neural networks (MLP)
 scikit-learn>=1.6,<2
 
+# Nonlinear dimensionality reduction (Week 6); includes Numba dependencies
+umap-learn>=0.5.7,<0.6
+
 # Notebook use on Binder and on students' own computers
 jupyterlab>=4.3,<5
 ipykernel>=6.29,<7
